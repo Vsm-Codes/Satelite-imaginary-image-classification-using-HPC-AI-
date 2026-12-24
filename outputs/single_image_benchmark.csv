@@ -1,0 +1,3 @@
+device,image,warmup_runs,measured_runs,image_loading_ms,preprocessing_ms,mean_latency_ms,median_latency_ms,p95_latency_ms
+cpu,data/eurosat/eurosat/2750/HerbaceousVegetation/HerbaceousVegetation_1529.jpg,10,100,3.917,9.567,65.627,64.59,77.238
+cuda,data/eurosat/eurosat/2750/HerbaceousVegetation/HerbaceousVegetation_1529.jpg,10,100,1.737,4.945,9.347,7.907,19.096

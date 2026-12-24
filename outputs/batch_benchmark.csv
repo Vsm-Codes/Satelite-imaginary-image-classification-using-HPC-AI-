@@ -1,0 +1,9 @@
+device,batch_size,status,images,total_time_sec,images_per_sec,ms_per_image,peak_gpu_memory_mb
+cpu,1,SUCCESS,3000,201.016,14.92,67.005,
+cpu,4,SUCCESS,3000,161.831,18.54,53.944,
+cpu,8,SUCCESS,3000,164.369,18.25,54.79,
+cpu,16,SUCCESS,3000,206.383,14.54,68.794,
+cuda,1,SUCCESS,3000,37.172,80.71,12.391,112.52
+cuda,4,SUCCESS,3000,13.856,216.52,4.619,143.87
+cuda,8,SUCCESS,3000,12.62,237.71,4.207,185.08
+cuda,16,SUCCESS,3000,12.113,247.67,4.038,272.3
